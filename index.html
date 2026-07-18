@@ -1,0 +1,771 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0B1220" />
+    <meta
+      name="description"
+      content="Nimbus — a premium component platform that helps modern teams ship beautiful, accessible interfaces in record time."
+    />
+    <meta name="author" content="Nimbus Labs" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Nimbus — Ship interfaces that feel inevitable" />
+    <meta
+      property="og:description"
+      content="A premium component platform for modern product teams."
+    />
+
+    <title>Nimbus — Ship interfaces that feel inevitable</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <!-- ===== Loading Screen ===== -->
+    <div class="loader" id="loader" aria-hidden="true">
+      <div class="loader__mark" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <p class="loader__text">Loading Nimbus</p>
+    </div>
+
+    <!-- ===== Scroll Progress Bar ===== -->
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+    <!-- ===== Skip Link ===== -->
+    <a class="skip-link" href="#hero">Skip to content</a>
+
+    <!-- ===== Header ===== -->
+    <header class="header" id="header">
+      <div class="container header__inner">
+        <a href="#hero" class="brand" aria-label="Nimbus home">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+              <path
+                d="M6 22c0-4 3-6 6-6 0-5 4-8 8-8s7 3 7 7c0 .5 0 1-.1 1.5 2 .6 3.1 2.2 3.1 4.5 0 2.8-2.2 5-5 5H10c-2.8 0-4-1.7-4-4Z"
+                fill="url(#brand-grad)"
+              />
+              <defs>
+                <linearGradient id="brand-grad" x1="4" y1="8" x2="28" y2="24" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#14B8A6" />
+                  <stop offset="1" stop-color="#0D9488" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </span>
+          <span class="brand__name">Nimbus</span>
+        </a>
+
+        <nav class="nav" id="nav" aria-label="Primary">
+          <ul class="nav__list">
+            <li><a class="nav__link" href="#features">Features</a></li>
+            <li><a class="nav__link" href="#about">About</a></li>
+            <li><a class="nav__link" href="#services">Services</a></li>
+            <li><a class="nav__link" href="#work">Work</a></li>
+            <li><a class="nav__link" href="#testimonials">Voices</a></li>
+            <li><a class="nav__link" href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="header__actions">
+          <a href="#contact" class="btn btn--primary btn--sm">Get started</a>
+          <button
+            class="hamburger"
+            id="hamburger"
+            type="button"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="nav"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- ===== Hero ===== -->
+      <section class="hero" id="hero" aria-labelledby="hero-title">
+        <div class="hero__bg" aria-hidden="true">
+          <span class="hero__glow hero__glow--1"></span>
+          <span class="hero__glow hero__glow--2"></span>
+          <span class="hero__grid"></span>
+        </div>
+
+        <div class="container hero__inner">
+          <div class="hero__content reveal">
+            <span class="eyebrow">
+              <span class="eyebrow__dot" aria-hidden="true"></span>
+              Now in private beta · v2.0
+            </span>
+            <h1 id="hero-title" class="hero__title">
+              Ship interfaces that feel
+              <span class="text-grad">inevitable</span>.
+            </h1>
+            <p class="hero__lead">
+              Nimbus is a component platform built for modern product teams.
+              Design systems, accessibility, and motion — wired in by default,
+              so you can focus on the product, not the plumbing.
+            </p>
+            <div class="hero__cta">
+              <a href="#contact" class="btn btn--primary">
+                Start building
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+              <a href="#features" class="btn btn--ghost">See features</a>
+            </div>
+
+            <dl class="hero__stats">
+              <div>
+                <dt>12k+</dt>
+                <dd>Teams building</dd>
+              </div>
+              <div>
+                <dt>99.98%</dt>
+                <dd>Uptime</dd>
+              </div>
+              <div>
+                <dt>4.9/5</dt>
+                <dd>Developer love</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="hero__art reveal" aria-hidden="true">
+            <div class="hero__card hero__card--a">
+              <div class="hero__card-head">
+                <span class="dot dot--r"></span>
+                <span class="dot dot--y"></span>
+                <span class="dot dot--g"></span>
+              </div>
+              <div class="hero__card-body">
+                <div class="hero__line w-70"></div>
+                <div class="hero__line w-90"></div>
+                <div class="hero__line w-50"></div>
+                <div class="hero__chart">
+                  <span style="--h: 40%"></span>
+                  <span style="--h: 65%"></span>
+                  <span style="--h: 50%"></span>
+                  <span style="--h: 85%"></span>
+                  <span style="--h: 72%"></span>
+                  <span style="--h: 95%"></span>
+                </div>
+              </div>
+            </div>
+            <div class="hero__card hero__card--b">
+              <div class="hero__pill">
+                <span class="hero__pill-dot"></span>
+                Live deploy
+              </div>
+              <p class="hero__pill-text">Build · 1.2s</p>
+            </div>
+            <div class="hero__card hero__card--c">
+              <svg viewBox="0 0 48 48" width="40" height="40" fill="none">
+                <circle cx="24" cy="24" r="20" stroke="#14B8A6" stroke-width="3" stroke-dasharray="90 60" stroke-linecap="round" />
+                <path d="M16 24l6 6 10-12" stroke="#0D9488" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <span>Accessibility score 100</span>
+            </div>
+            <div class="hero__blob" aria-hidden="true"></div>
+          </div>
+        </div>
+
+        <a href="#features" class="scroll-indicator" aria-label="Scroll to features">
+          <span class="scroll-indicator__mouse"><span></span></span>
+          <span class="scroll-indicator__text">Scroll</span>
+        </a>
+      </section>
+
+      <!-- ===== Logos / Trust ===== -->
+      <section class="logos" aria-label="Trusted by leading teams">
+        <div class="container">
+          <p class="logos__title">Trusted by product teams at</p>
+          <ul class="logos__list">
+            <li>Northwind</li>
+            <li>Lumen</li>
+            <li>Vertex</li>
+            <li>Quanta</li>
+            <li>Halcyon</li>
+            <li>Meridian</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ===== Features ===== -->
+      <section class="section features" id="features" aria-labelledby="features-title">
+        <div class="container">
+          <header class="section__head reveal">
+            <span class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span> Features</span>
+            <h2 id="features-title" class="section__title">
+              Everything you need, nothing you don't.
+            </h2>
+            <p class="section__lead">
+              A curated toolkit for teams that care about craft. Each primitive
+              is designed to compose, theme, and scale.
+            </p>
+          </header>
+
+          <div class="features__grid">
+            <article class="card feature reveal">
+              <span class="feature__icon">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none"><path d="M4 7l8-4 8 4-8 4-8-4Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M4 12l8 4 8-4M4 17l8 4 8-4" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+              </span>
+              <h3 class="feature__title">Composable primitives</h3>
+              <p class="feature__text">
+                Build with unstyled, accessible building blocks that snap together
+                without fighting the framework.
+              </p>
+            </article>
+
+            <article class="card feature reveal">
+              <span class="feature__icon">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none"><path d="M12 3v18M3 12h18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/></svg>
+              </span>
+              <h3 class="feature__title">Token-driven theming</h3>
+              <p class="feature__text">
+                One source of truth for color, type, and motion. Rebrand in
+                minutes, not sprints.
+              </p>
+            </article>
+
+            <article class="card feature reveal">
+              <span class="feature__icon">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none"><path d="M4 12a8 8 0 0116 0" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M4 12a8 8 0 0016 0" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" transform="rotate(180 12 12)"/><circle cx="12" cy="12" r="2.5" stroke="currentColor" stroke-width="1.8"/></svg>
+              </span>
+              <h3 class="feature__title">Accessibility built-in</h3>
+              <p class="feature__text">
+                WCAG-compliant defaults, focus management, and keyboard flows
+                wired in from the first render.
+              </p>
+            </article>
+
+            <article class="card feature reveal">
+              <span class="feature__icon">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+              </span>
+              <h3 class="feature__title">Instant performance</h3>
+              <p class="feature__text">
+                Lazy primitives and zero-runtime CSS ship a sub-100ms first paint
+                out of the box.
+              </p>
+            </article>
+
+            <article class="card feature reveal">
+              <span class="feature__icon">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none"><rect x="3" y="4" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M3 8h18M8 21h8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              </span>
+              <h3 class="feature__title">Responsive by default</h3>
+              <p class="feature__text">
+                Fluid grids and container queries that adapt from a watch to a
+                wall display without breakpoints.
+              </p>
+            </article>
+
+            <article class="card feature reveal">
+              <span class="feature__icon">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none"><path d="M12 2l2.4 6.9H22l-6 4.4 2.3 7L12 16l-6.3 4.3 2.3-7-6-4.4h7.6L12 2Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+              </span>
+              <h3 class="feature__title">Motion that matters</h3>
+              <p class="feature__text">
+                Tasteful, physics-based transitions that guide attention
+                without ever getting in the way.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== About ===== -->
+      <section class="section about" id="about" aria-labelledby="about-title">
+        <div class="container about__grid">
+          <div class="about__art reveal" aria-hidden="true">
+            <div class="about__frame">
+              <div class="about__orb"></div>
+              <div class="about__ring"></div>
+              <div class="about__ring about__ring--2"></div>
+            </div>
+            <div class="about__chip about__chip--1">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12l4 4L19 6" stroke="#0D9488" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Shipped
+            </div>
+            <div class="about__chip about__chip--2">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#F59E0B" stroke-width="2.2"/><path d="M12 7v5l3 2" stroke="#F59E0B" stroke-width="2.2" stroke-linecap="round"/></svg>
+              Real-time
+            </div>
+          </div>
+
+          <div class="about__content reveal">
+            <span class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span> About Nimbus</span>
+            <h2 id="about-title" class="section__title">
+              We build the layer between idea and interface.
+            </h2>
+            <p class="section__lead">
+              Nimbus started as an internal toolkit at a fast-growing startup.
+              After years of polishing, we're sharing it with teams who believe
+              that great software should feel effortless.
+            </p>
+
+            <ul class="about__list">
+              <li>
+                <span class="about__check" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 12l4 4L19 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+                Battle-tested across 200+ production deployments.
+              </li>
+              <li>
+                <span class="about__check" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 12l4 4L19 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+                Open standards: no lock-in, ever.
+              </li>
+              <li>
+                <span class="about__check" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 12l4 4L19 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+                Maintained by a team that ships every week.
+              </li>
+            </ul>
+
+            <dl class="stats">
+              <div class="stats__item">
+                <dd class="stats__num" data-count="200" data-suffix="+">0</dd>
+                <dt class="stats__label">Production deploys</dt>
+              </div>
+              <div class="stats__item">
+                <dd class="stats__num" data-count="98" data-suffix="%">0</dd>
+                <dt class="stats__label">Lighthouse a11y</dt>
+              </div>
+              <div class="stats__item">
+                <dd class="stats__num" data-count="12" data-suffix="k+">0</dd>
+                <dt class="stats__label">Active teams</dt>
+              </div>
+              <div class="stats__item">
+                <dd class="stats__num" data-count="48" data-suffix="h">0</dd>
+                <dt class="stats__label">Avg. ship time</dt>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Services ===== -->
+      <section class="section services" id="services" aria-labelledby="services-title">
+        <div class="container">
+          <header class="section__head reveal">
+            <span class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span> Services</span>
+            <h2 id="services-title" class="section__title">Frontend capabilities, end to end.</h2>
+            <p class="section__lead">
+              From design systems to performance audits, we cover the full
+              surface area of modern interface engineering.
+            </p>
+          </header>
+
+          <div class="services__grid">
+            <article class="service reveal">
+              <span class="service__index">01</span>
+              <h3 class="service__title">Design system engineering</h3>
+              <p class="service__text">
+                Tokens, components, and documentation that scale across
+                platforms and product lines.
+              </p>
+              <ul class="service__tags">
+                <li>Tokens</li><li>Components</li><li>Docs</li>
+              </ul>
+            </article>
+
+            <article class="service reveal">
+              <span class="service__index">02</span>
+              <h3 class="service__title">Interaction & motion</h3>
+              <p class="service__text">
+                Choreographed transitions and micro-interactions that make
+                products feel alive and considered.
+              </p>
+              <ul class="service__tags">
+                <li>Motion</li><li>GSAP</li><li>SVG</li>
+              </ul>
+            </article>
+
+            <article class="service reveal">
+              <span class="service__index">03</span>
+              <h3 class="service__title">Performance audits</h3>
+              <p class="service__text">
+                Core Web Vitals deep-dives, bundle analysis, and a prioritized
+                roadmap to a faster product.
+              </p>
+              <ul class="service__tags">
+                <li>LCP</li><li>CLS</li><li>INP</li>
+              </ul>
+            </article>
+
+            <article class="service reveal">
+              <span class="service__index">04</span>
+              <h3 class="service__title">Accessibility consulting</h3>
+              <p class="service__text">
+                Audits, remediation, and training to make your product usable by
+                everyone, on any device.
+              </p>
+              <ul class="service__tags">
+                <li>WCAG</li><li>ARIA</li><li>Keyboard</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Project Showcase ===== -->
+      <section class="section work" id="work" aria-labelledby="work-title">
+        <div class="container">
+          <header class="section__head reveal">
+            <span class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span> Selected work</span>
+            <h2 id="work-title" class="section__title">Products we helped ship.</h2>
+            <p class="section__lead">
+              A small selection of recent collaborations across fintech,
+              developer tools, and climate.
+            </p>
+          </header>
+
+          <div class="work__grid">
+            <article class="project reveal">
+              <div class="project__media">
+                <div class="project__art project__art--1" aria-hidden="true">
+                  <span></span><span></span><span></span>
+                </div>
+                <span class="project__tag">Fintech</span>
+              </div>
+              <div class="project__body">
+                <h3 class="project__title">Ledgerline</h3>
+                <p class="project__text">
+                  A real-time treasury dashboard for finance teams, built with
+                  a fully tokened design system.
+                </p>
+                <a href="#contact" class="link-arrow">
+                  View case study
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="project reveal">
+              <div class="project__media">
+                <div class="project__art project__art--2" aria-hidden="true">
+                  <span></span><span></span><span></span>
+                </div>
+                <span class="project__tag">Dev tools</span>
+              </div>
+              <div class="project__body">
+                <h3 class="project__title">Quanta CLI</h3>
+                <p class="project__text">
+                  A developer-first command center with a keyboard-driven
+                  interface and live telemetry.
+                </p>
+                <a href="#contact" class="link-arrow">
+                  View case study
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="project reveal">
+              <div class="project__media">
+                <div class="project__art project__art--3" aria-hidden="true">
+                  <span></span><span></span><span></span>
+                </div>
+                <span class="project__tag">Climate</span>
+              </div>
+              <div class="project__body">
+                <h3 class="project__title">Halcyon Grid</h3>
+                <p class="project__text">
+                  An energy forecasting platform that turns satellite data into
+                  beautiful, actionable maps.
+                </p>
+                <a href="#contact" class="link-arrow">
+                  View case study
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Testimonials ===== -->
+      <section class="section testimonials" id="testimonials" aria-labelledby="testimonials-title">
+        <div class="container">
+          <header class="section__head reveal">
+            <span class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span> Voices</span>
+            <h2 id="testimonials-title" class="section__title">Loved by the people who build.</h2>
+            <p class="section__lead">
+              Engineers, designers, and founders on what changed when they
+              switched to Nimbus.
+            </p>
+          </header>
+
+          <div class="testimonials__grid">
+            <figure class="testimonial reveal">
+              <div class="testimonial__stars" aria-label="5 out of 5 stars">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2l2.4 6.9H22l-6 4.4 2.3 7L12 16l-6.3 4.3 2.3-7-6-4.4h7.6L12 2Z"/></svg>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2l2.4 6.9H22l-6 4.4 2.3 7L12 16l-6.3 4.3 2.3-7-6-4.4h7.6L12 2Z"/></svg>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2l2.4 6.9H22l-6 4.4 2.3 7L12 16l-6.3 4.3 2.3-7-6-4.4h7.6L12 2Z"/></svg>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2l2.4 6.9H22l-6 4.4 2.3 7L12 16l-6.3 4.3 2.3-7-6-4.4h7.6L12 2Z"/></svg>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2l2.4 6.9H22l-6 4.4 2.3 7L12 16l-6.3 4.3 2.3-7-6-4.4h7.6L12 2Z"/></svg>
+              </div>
+              <blockquote class="testimonial__quote">
+                "We replaced three internal libraries with Nimbus in a weekend.
+                Our designers ship directly to production now — engineers review
+                instead of rewrite."
+              </blockquote>
+              <figcaption class="testimonial__author">
+                <span class="testimonial__avatar" aria-hidden="true">AM</span>
+                <span class="testimonial__meta">
+                  <span class="testimonial__name">Aria Mendez</span>
+                  <span class="testimonial__role">Head of Design, Ledgerline</span>
+                </span>
+              </figcaption>
+            </figure>
+
+            <figure class="testimonial reveal">
+              <div class="testimonial__stars" aria-label="5 out of 5 stars">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2l2.4 6.9H22l-6 4.4 2.3 7L12 16l-6.3 4.3 2.3-7-6-4.4h7.6L12 2Z"/></svg>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2l2.4 6.9H22l-6 4.4 2.3 7L12 16l-6.3 4.3 2.3-7-6-4.4h7.6L12 2Z"/></svg>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2l2.4 6.9H22l-6 4.4 2.3 7L12 16l-6.3 4.3 2.3-7-6-4.4h7.6L12 2Z"/></svg>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2l2.4 6.9H22l-6 4.4 2.3 7L12 16l-6.3 4.3 2.3-7-6-4.4h7.6L12 2Z"/></svg>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2l2.4 6.9H22l-6 4.4 2.3 7L12 16l-6.3 4.3 2.3-7-6-4.4h7.6L12 2Z"/></svg>
+              </div>
+              <blockquote class="testimonial__quote">
+                "The accessibility story alone justified the switch. We passed
+                our enterprise audit on the first try — no remediation sprint."
+              </blockquote>
+              <figcaption class="testimonial__author">
+                <span class="testimonial__avatar" aria-hidden="true">JK</span>
+                <span class="testimonial__meta">
+                  <span class="testimonial__name">Jonas Kaur</span>
+                  <span class="testimonial__role">Staff Engineer, Quanta</span>
+                </span>
+              </figcaption>
+            </figure>
+
+            <figure class="testimonial reveal">
+              <div class="testimonial__stars" aria-label="5 out of 5 stars">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2l2.4 6.9H22l-6 4.4 2.3 7L12 16l-6.3 4.3 2.3-7-6-4.4h7.6L12 2Z"/></svg>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2l2.4 6.9H22l-6 4.4 2.3 7L12 16l-6.3 4.3 2.3-7-6-4.4h7.6L12 2Z"/></svg>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2l2.4 6.9H22l-6 4.4 2.3 7L12 16l-6.3 4.3 2.3-7-6-4.4h7.6L12 2Z"/></svg>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2l2.4 6.9H22l-6 4.4 2.3 7L12 16l-6.3 4.3 2.3-7-6-4.4h7.6L12 2Z"/></svg>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2l2.4 6.9H22l-6 4.4 2.3 7L12 16l-6.3 4.3 2.3-7-6-4.4h7.6L12 2Z"/></svg>
+              </div>
+              <blockquote class="testimonial__quote">
+                "It feels like the team that built Nimbus has been in our
+                standups. The defaults match how we actually want to ship."
+              </blockquote>
+              <figcaption class="testimonial__author">
+                <span class="testimonial__avatar" aria-hidden="true">RO</span>
+                <span class="testimonial__meta">
+                  <span class="testimonial__name">Reni Okafor</span>
+                  <span class="testimonial__role">Founder, Halcyon Grid</span>
+                </span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Contact ===== -->
+      <section class="section contact" id="contact" aria-labelledby="contact-title">
+        <div class="container contact__grid">
+          <div class="contact__intro reveal">
+            <span class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span> Contact</span>
+            <h2 id="contact-title" class="section__title">Let's build something inevitable.</h2>
+            <p class="section__lead">
+              Tell us about your project. We reply within one business day —
+              usually much faster.
+            </p>
+            <ul class="contact__list">
+              <li>
+                <span class="contact__ico" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M4 7l8 6 8-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+                hello@nimbus.studio
+              </li>
+              <li>
+                <span class="contact__ico" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 4h4l2 5-3 2a12 12 0 005 5l2-3 5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+                </span>
+                +1 (415) 555-0142
+              </li>
+              <li>
+                <span class="contact__ico" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 21s7-5.5 7-11a7 7 0 10-14 0c0 5.5 7 11 7 11Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.8"/></svg>
+                </span>
+                Remote · San Francisco, CA
+              </li>
+            </ul>
+          </div>
+
+          <form class="contact__form reveal" id="contactForm" novalidate>
+            <div class="field">
+              <label for="name">Full name</label>
+              <input type="text" id="name" name="name" autocomplete="name" required aria-describedby="name-error" />
+              <p class="field__error" id="name-error" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label for="email">Email address</label>
+              <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-error" />
+              <p class="field__error" id="email-error" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label for="company">Company <span class="field__optional">(optional)</span></label>
+              <input type="text" id="company" name="company" autocomplete="organization" />
+            </div>
+
+            <div class="field">
+              <label for="budget">Project budget</label>
+              <select id="budget" name="budget" required aria-describedby="budget-error">
+                <option value="" disabled selected>Select a range</option>
+                <option value="10k">&lt; $10k</option>
+                <option value="10-50k">$10k – $50k</option>
+                <option value="50-150k">$50k – $150k</option>
+                <option value="150k+">$150k+</option>
+              </select>
+              <p class="field__error" id="budget-error" aria-live="polite"></p>
+            </div>
+
+            <div class="field field--full">
+              <label for="message">Project details</label>
+              <textarea id="message" name="message" rows="4" required aria-describedby="message-error"></textarea>
+              <p class="field__error" id="message-error" aria-live="polite"></p>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--block">
+              Send message
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+
+            <p class="contact__success" id="formSuccess" role="status" hidden>
+              Thanks — your message is on its way. We'll be in touch shortly.
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===== Footer ===== -->
+    <footer class="footer" aria-labelledby="footer-title">
+      <h2 id="footer-title" class="sr-only">Footer</h2>
+      <div class="container footer__inner">
+        <div class="footer__brand">
+          <a href="#hero" class="brand" aria-label="Nimbus home">
+            <span class="brand__mark" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+                <path d="M6 22c0-4 3-6 6-6 0-5 4-8 8-8s7 3 7 7c0 .5 0 1-.1 1.5 2 .6 3.1 2.2 3.1 4.5 0 2.8-2.2 5-5 5H10c-2.8 0-4-1.7-4-4Z" fill="url(#footer-grad)"/>
+                <defs><linearGradient id="footer-grad" x1="4" y1="8" x2="28" y2="24" gradientUnits="userSpaceOnUse"><stop stop-color="#14B8A6"/><stop offset="1" stop-color="#0D9488"/></linearGradient></defs>
+              </svg>
+            </span>
+            <span class="brand__name">Nimbus</span>
+          </a>
+          <p class="footer__tag">
+            The component platform for teams that ship interfaces that feel
+            inevitable.
+          </p>
+          <ul class="social">
+            <li>
+              <a href="#" aria-label="Nimbus on Twitter">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 4h2.7l-5.9 6.7L22.5 20h-5.4l-4.2-5.5L8.4 20H5.7l6.3-7.2L5 4h5.5l3.8 5L18.9 4Zm-1 14.3h1.5L9.1 5.6H7.5L17.9 18.3Z"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="Nimbus on GitHub">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .8 0-.7.4-1.1.6-1.4-2.2-.2-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.4 9.4 0 015 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.8-4.6 5 .4.3.7.9.7 1.8v2.7c0 .3.2.6.7.5A10 10 0 0012 2Z"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="Nimbus on LinkedIn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5A2.5 2.5 0 002.5 6a2.5 2.5 0 002.5 2.5A2.5 2.5 0 007.5 6a2.5 2.5 0 00-2.52-2.5zM3 9h4v12H3zM10 9h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.5c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21h-4z"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="Nimbus on Dribbble">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 100 20 10 10 0 000-20Zm6.6 6.2a8.2 8.2 0 011.7 4.9c-.3 0-2.9-.6-5.5-.3-.1-.2-.2-.4-.3-.7a13 13 0 00-.5-1.1c2.9-1.2 4.2-2.9 4.6-3.4l-.3.6ZM12 3.7c2 0 3.8.7 5.2 2-.4.5-1.6 2-4.3 3a32 32 0 00-3-4.7c.7-.2 1.4-.3 2.1-.3Zm-3.8 1a40 40 0 013 4.6c-3.8 1-7.2 1-7.6 1a8.3 8.3 0 014.6-5.6ZM3.7 12v-.3c.4 0 4.4.1 8.5-1.2.2.5.5 1 .7 1.4-3.7 1-5.6 4-5.8 4.2A8.3 8.3 0 013.7 12Zm8.3 8.3c-1.9 0-3.6-.6-5-1.7.2-.3 1.7-3.3 5.8-4.6 1.1 2.9 1.6 5.3 1.7 6a8.3 8.3 0 01-2.5.3Zm4.2-1.2c-.1-.6-.5-2.9-1.5-5.7 2.5-.4 4.6.3 4.9.4a8.3 8.3 0 01-3.4 5.3Z"/></svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <nav class="footer__col" aria-label="Product">
+          <h3 class="footer__heading">Product</h3>
+          <ul>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#work">Work</a></li>
+            <li><a href="#contact">Pricing</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer__col" aria-label="Company">
+          <h3 class="footer__heading">Company</h3>
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#testimonials">Voices</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press kit</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer__col" aria-label="Resources">
+          <h3 class="footer__heading">Resources</h3>
+          <ul>
+            <li><a href="#">Docs</a></li>
+            <li><a href="#">Changelog</a></li>
+            <li><a href="#">Guides</a></li>
+            <li><a href="#">Status</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer__col footer__news">
+          <h3 class="footer__heading">Stay in the loop</h3>
+          <p class="footer__news-text">Monthly notes on craft, no spam.</p>
+          <form class="news" id="newsForm" novalidate>
+            <label class="sr-only" for="news-email">Email address</label>
+            <input type="email" id="news-email" name="news-email" placeholder="you@company.com" required />
+            <button type="submit" class="btn btn--primary btn--sm" aria-label="Subscribe">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </form>
+          <p class="field__error" id="news-error" aria-live="polite"></p>
+        </div>
+      </div>
+
+      <div class="container footer__bottom">
+        <p>&copy; <span id="year"></span> Nimbus Labs. All rights reserved.</p>
+        <ul class="footer__legal">
+          <li><a href="#">Privacy</a></li>
+          <li><a href="#">Terms</a></li>
+          <li><a href="#">Cookies</a></li>
+        </ul>
+      </div>
+    </footer>
+
+    <!-- ===== Back to top ===== -->
+    <button class="to-top" id="toTop" type="button" aria-label="Back to top">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 19V5M6 11l6-6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
